@@ -18,6 +18,7 @@ Open any folder or repository inside a Docker container and take advantage of Vi
 At the end a new container will be started that mounts a persisten volume (WSJ on Windows) for the project and the VS Code extensions and settings.
 
 ----
+
 Other option - keep the project on the baremetal's drive and mount it to the container.
 
 Ref: https://lemariva.com/blog/2020/10/vscode-c-development-and-debugging-containers
