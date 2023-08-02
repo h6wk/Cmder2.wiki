@@ -29,3 +29,9 @@ yay -S (or) -U (or) -R -- Same as their pacman equivalents, but with AUR support
 * yay -G (AUR package) -- Downloads PKGBUILDs for an AUR package
 * yay -P --stats -- list useful statistics regarding system packages
 
+
+
+***
+Download and install ms ttf:
+
+https://www.youtube.com/watch?v=suO_eUrc7dk
