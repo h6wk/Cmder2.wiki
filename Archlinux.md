@@ -6,9 +6,9 @@ https://www.youtube.com/watch?v=NzNuFN9hqjI
 
 ==== Installing yay ====
 
-git clone https://aur.archlinux.org/yay.git
-cd yay
-makepkg -si
+1. git clone https://aur.archlinux.org/yay.git
+2. cd yay
+3. makepkg -si
 
 ===== How to use yay ====
 
@@ -22,12 +22,10 @@ yay -S (or) -U (or) -R -- Same as their pacman equivalents, but with AUR support
 
 === Some useful commands: ===
 
-yay -Syu -- Updates the entire system like pacman, but also updates AUR
-yay -c -- Cleans unused packages
-yay -Sc -- Cleans pacman & AUR package caches
-
-yay --noconfirm (options) -- Skips all y/n and other checks
-
-yay -G (AUR package) -- Downloads PKGBUILDs for an AUR package
-yay -P --stats -- list useful statistics regarding system packages
+* yay -Syu -- Updates the entire system like pacman, but also updates AUR
+* yay -c -- Cleans unused packages
+* yay -Sc -- Cleans pacman & AUR package caches
+* yay --noconfirm (options) -- Skips all y/n and other checks
+* yay -G (AUR package) -- Downloads PKGBUILDs for an AUR package
+* yay -P --stats -- list useful statistics regarding system packages
 
