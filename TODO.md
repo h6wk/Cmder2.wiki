@@ -1,5 +1,6 @@
 1) Genrule target to generate puml and svg
 
+```
 # genrule(
 #     name = "generate_puml_file",
 #     # srcs = [
@@ -23,3 +24,4 @@
 #     outs = ["classdiagram.svg"],
 #     cmd = "java  -jar /root/plantuml-1.2023.10.jar  -tsvg -I $(location classdiagram.puml)",
 # )
+```
