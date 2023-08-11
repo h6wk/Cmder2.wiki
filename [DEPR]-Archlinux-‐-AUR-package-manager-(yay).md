@@ -35,3 +35,7 @@ yay -S (or) -U (or) -R -- Same as their pacman equivalents, but with AUR support
 Download and install ms ttf:
 
 https://www.youtube.com/watch?v=suO_eUrc7dk
+
+
+***
+Outcome: Not working within container environment without systemd!!!
