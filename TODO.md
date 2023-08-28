@@ -25,3 +25,8 @@
 #     cmd = "java  -jar /root/plantuml-1.2023.10.jar  -tsvg -I $(location classdiagram.puml)",
 # )
 ```
+
+
+2. Private constructore + std::make_shared<> (C++20) ?
+
+3. pthread_setname_np(pthread_self(), "TH_MAIN"); 
