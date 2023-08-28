@@ -30,3 +30,19 @@
 2. Private constructore + std::make_shared<> (C++20) ?
 
 3. pthread_setname_np(pthread_self(), "TH_MAIN"); 
+
+
+IDEAS:
+
+    Threadpool docu
+    - https://www.cnblogs.com/sinkinben/p/16064857.html
+    - https://blog.eiler.eu/posts/20210512/
+    - https://github.com/mtrebi/thread-pool
+
+    Coroutine
+    - https://blog.eiler.eu/posts/20210512/
+
+    Bazelisk
+    - https://github.com/bazelbuild/bazelisk/releases
+    - https://github.com/bazelbuild/bazelisk/blob/master/README.md
+    
