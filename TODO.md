@@ -41,6 +41,7 @@ IDEAS:
 
     Coroutine
     - https://blog.eiler.eu/posts/20210512/
+    - https://www.scs.stanford.edu/~dm/blog/c++-coroutines.html
 
     Bazelisk
     - https://github.com/bazelbuild/bazelisk/releases
